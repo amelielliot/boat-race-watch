@@ -1,8 +1,10 @@
 from __future__ import annotations
 
 import re
+import subprocess
 from datetime import date, datetime
 from itertools import permutations
+from urllib.parse import urlencode
 from zoneinfo import ZoneInfo
 
 import requests
@@ -156,25 +158,54 @@ def parse_exacta_odds(html: str) -> dict[str, float]:
     return best
 
 
+def _fetch_official_odds_html(url: str, params: dict[str, str | int], timeout: int = 20) -> str:
+    """Fetch an official odds page with curl.
+
+    The official site currently rejects Python requests from GitHub-hosted runners
+    with HTTP 403, while the runner's ordinary curl client is accepted. Keep this
+    transport limited to the two deadline odds pages and retain strict timeouts.
+    """
+    full_url = f"{url}?{urlencode(params)}"
+    try:
+        result = subprocess.run(
+            [
+                "curl",
+                "--fail",
+                "--silent",
+                "--show-error",
+                "--connect-timeout",
+                "10",
+                "--max-time",
+                str(timeout),
+                "--header",
+                f"User-Agent: {USER_AGENT}",
+                full_url,
+            ],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=False,
+        )
+    except FileNotFoundError as exc:
+        raise DataError("オッズ取得に必要なcurlが見つかりません") from exc
+    if result.returncode != 0:
+        detail = result.stderr.strip().replace("\n", " ")[:200]
+        raise DataError(f"公式オッズ通信失敗（curl終了コード{result.returncode}）: {detail}")
+    return result.stdout
+
+
 def fetch_trifecta_odds(day: date, stadium: int, race_number: int, session=None) -> dict[str, float]:
-    client = session or requests.Session()
-    response = client.get(
+    html = _fetch_official_odds_html(
         TRIFECTA_ODDS_URL,
-        params={"hd": day.strftime("%Y%m%d"), "jcd": f"{stadium:02d}", "rno": race_number},
-        timeout=20,
-        headers={"User-Agent": USER_AGENT},
+        {"rno": race_number, "jcd": f"{stadium:02d}", "hd": day.strftime("%Y%m%d")},
     )
-    response.raise_for_status()
-    return parse_trifecta_odds(response.text)
+    return parse_trifecta_odds(html)
 
 
 def fetch_exacta_odds(day: date, stadium: int, race_number: int, session=None) -> dict[str, float]:
-    client = session or requests.Session()
-    response = client.get(
+    html = _fetch_official_odds_html(
         EXACTA_ODDS_URL,
-        params={"hd": day.strftime("%Y%m%d"), "jcd": f"{stadium:02d}", "rno": race_number},
-        timeout=20,
-        headers={"User-Agent": USER_AGENT},
+        {"rno": race_number, "jcd": f"{stadium:02d}", "hd": day.strftime("%Y%m%d")},
     )
-    response.raise_for_status()
-    return parse_exacta_odds(response.text)
+    return parse_exacta_odds(html)
