@@ -12,22 +12,39 @@ permissions:
 
 jobs:
   probe:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [ubuntu-latest, macos-14]
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Check official exacta and trifecta pages
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Compare curl and application HTTP client
         shell: bash
         run: |
-          for endpoint in odds2tf odds3t; do
-            url="https://www.boatrace.jp/owpc/pc/race/${endpoint}?rno=12&jcd=20&hd=20261204"
-            status=$(curl --silent --show-error \
-              --output /dev/null \
-              --write-out '%{http_code}' \
-              --header 'User-Agent: boat-race-watch/0.1 (+personal advisory; low-frequency candidate requests)' \
-              "$url")
-            echo "${endpoint}: HTTP ${status}"
-          done
+          curl_url='https://www.boatrace.jp/owpc/pc/race/odds3t?rno=12&jcd=20&hd=20261204'
+          curl_status=$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' \
+            --header 'User-Agent: boat-race-watch/0.1 (+personal advisory; low-frequency candidate requests)' \
+            "$curl_url")
+          echo "curl odds3t: HTTP ${curl_status}"
+          python - <<'PY'
+          import requests
+          from time import monotonic
+
+          session = requests.Session()
+          headers = {"User-Agent": "boat-race-watch/0.1 (+personal advisory; low-frequency candidate requests)"}
+          for stadium in (12, 20, 24):
+              for endpoint in ("odds2tf", "odds3t"):
+                  started = monotonic()
+                  response = session.get(
+                      f"https://www.boatrace.jp/owpc/pc/race/{endpoint}",
+                      params={"hd": "20261204", "jcd": f"{stadium:02d}", "rno": 12},
+                      timeout=20,
+                      headers=headers,
+                  )
+                  print(
+                      f"requests stadium={stadium:02d} {endpoint}: "
+                      f"HTTP {response.status_code}, bytes={len(response.content)}, "
+                      f"seconds={monotonic() - started:.1f}"
+                  )
+          PY
