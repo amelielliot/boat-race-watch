@@ -6119,11 +6119,46 @@
         }
       },
       "date": "2026-12-09",
+      "hit": false,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": -2000,
+      "race_number": 8,
+      "recorded_at": "2026-12-09T13:43:19.996954+09:00",
+      "return_amount": 0,
+      "settled_at": "2026-12-09T14:14:15.978838+09:00",
+      "source": "automatic",
+      "stadium_number": 2,
+      "stake": 2000,
+      "status": "settled",
+      "validation": true
+    },
+    "20261209-02-09": {
+      "bets": {
+        "3T:1-2-3": {
+          "expected_value": 1.5698,
+          "odds": 13.5,
+          "probability": 0.11627869,
+          "stake": 800
+        },
+        "3T:1-3-2": {
+          "expected_value": 1.6626,
+          "odds": 15.7,
+          "probability": 0.10589831,
+          "stake": 800
+        },
+        "3T:3-1-2": {
+          "expected_value": 1.4312,
+          "odds": 26.4,
+          "probability": 0.05421341,
+          "stake": 400
+        }
+      },
+      "date": "2026-12-09",
       "hit": null,
       "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
       "profit": null,
-      "race_number": 8,
-      "recorded_at": "2026-12-09T13:43:19.996954+09:00",
+      "race_number": 9,
+      "recorded_at": "2026-12-09T14:14:15.978838+09:00",
       "return_amount": null,
       "settled_at": null,
       "source": "automatic",
@@ -6282,20 +6317,20 @@
         }
       },
       "date": "2026-12-09",
-      "hit": null,
+      "hit": false,
       "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
-      "profit": null,
+      "profit": -2000,
       "race_number": 7,
       "recorded_at": "2026-12-09T13:43:19.996954+09:00",
-      "return_amount": null,
-      "settled_at": null,
+      "return_amount": 0,
+      "settled_at": "2026-12-09T14:14:15.978838+09:00",
       "source": "automatic",
       "stadium_number": 22,
       "stake": 2000,
-      "status": "pending",
+      "status": "settled",
       "validation": true
     }
   },
-  "updated_at": "2026-12-09T13:43:55+09:00",
+  "updated_at": "2026-12-09T14:14:36+09:00",
   "version": 1
 }
