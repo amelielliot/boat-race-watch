@@ -6167,6 +6167,35 @@
       "status": "settled",
       "validation": true
     },
+    "20261209-08-12": {
+      "bets": {
+        "3T:1-2-6": {
+          "expected_value": 1.3016,
+          "odds": 18.2,
+          "probability": 0.07151845,
+          "stake": 1400
+        },
+        "3T:2-1-4": {
+          "expected_value": 1.2211,
+          "odds": 36.1,
+          "probability": 0.03382651,
+          "stake": 600
+        }
+      },
+      "date": "2026-12-09",
+      "hit": null,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": null,
+      "race_number": 12,
+      "recorded_at": "2026-12-09T15:47:06.438695+09:00",
+      "return_amount": null,
+      "settled_at": null,
+      "source": "automatic",
+      "stadium_number": 8,
+      "stake": 2000,
+      "status": "pending",
+      "validation": true
+    },
     "20261209-13-04": {
       "bets": {
         "3T:1-2-6": {
@@ -6428,8 +6457,43 @@
       "stake": 2000,
       "status": "pending",
       "validation": true
+    },
+    "20261209-22-11": {
+      "bets": {
+        "3T:1-6-2": {
+          "expected_value": 1.4861,
+          "odds": 22.1,
+          "probability": 0.06724447,
+          "stake": 900
+        },
+        "3T:1-6-3": {
+          "expected_value": 1.5209,
+          "odds": 37.8,
+          "probability": 0.04023446,
+          "stake": 600
+        },
+        "3T:1-6-5": {
+          "expected_value": 1.5972,
+          "odds": 43.4,
+          "probability": 0.03680156,
+          "stake": 500
+        }
+      },
+      "date": "2026-12-09",
+      "hit": null,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": null,
+      "race_number": 11,
+      "recorded_at": "2026-12-09T15:47:06.438695+09:00",
+      "return_amount": null,
+      "settled_at": null,
+      "source": "automatic",
+      "stadium_number": 22,
+      "stake": 2000,
+      "status": "pending",
+      "validation": true
     }
   },
-  "updated_at": "2026-12-09T15:26:44+09:00",
+  "updated_at": "2026-12-09T15:48:06+09:00",
   "version": 1
 }
