@@ -6901,6 +6901,41 @@
       "status": "settled",
       "validation": true
     },
+    "20261211-02-08": {
+      "bets": {
+        "3T:1-4-6": {
+          "expected_value": 1.9226,
+          "odds": 49.2,
+          "probability": 0.03907663,
+          "stake": 700
+        },
+        "3T:4-1-6": {
+          "expected_value": 1.1681,
+          "odds": 27.4,
+          "probability": 0.04263006,
+          "stake": 700
+        },
+        "3T:4-2-6": {
+          "expected_value": 1.5917,
+          "odds": 48.3,
+          "probability": 0.03295477,
+          "stake": 600
+        }
+      },
+      "date": "2026-12-11",
+      "hit": null,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": null,
+      "race_number": 8,
+      "recorded_at": "2026-12-11T13:44:48.329023+09:00",
+      "return_amount": null,
+      "settled_at": null,
+      "source": "automatic",
+      "stadium_number": 2,
+      "stake": 2000,
+      "status": "pending",
+      "validation": true
+    },
     "20261211-10-07": {
       "bets": {
         "3T:1-2-5": {
@@ -7106,6 +7141,6 @@
       "validation": true
     }
   },
-  "updated_at": "2026-12-11T13:24:54+09:00",
+  "updated_at": "2026-12-11T13:45:07+09:00",
   "version": 1
 }
