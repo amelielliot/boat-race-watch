@@ -7239,6 +7239,76 @@
       "status": "settled",
       "validation": true
     },
+    "20261212-02-12": {
+      "bets": {
+        "3T:1-2-5": {
+          "expected_value": 1.4464,
+          "odds": 22.7,
+          "probability": 0.06371892,
+          "stake": 800
+        },
+        "3T:1-2-6": {
+          "expected_value": 1.151,
+          "odds": 20.6,
+          "probability": 0.05587429,
+          "stake": 700
+        },
+        "3T:1-5-2": {
+          "expected_value": 1.578,
+          "odds": 46.2,
+          "probability": 0.0341549,
+          "stake": 500
+        }
+      },
+      "date": "2026-12-12",
+      "hit": null,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": null,
+      "race_number": 12,
+      "recorded_at": "2026-12-12T15:46:07.813616+09:00",
+      "return_amount": null,
+      "settled_at": null,
+      "source": "automatic",
+      "stadium_number": 2,
+      "stake": 2000,
+      "status": "pending",
+      "validation": true
+    },
+    "20261212-06-12": {
+      "bets": {
+        "3T:1-5-3": {
+          "expected_value": 1.3787,
+          "odds": 30.9,
+          "probability": 0.04461813,
+          "stake": 900
+        },
+        "3T:1-5-4": {
+          "expected_value": 1.1947,
+          "odds": 43.5,
+          "probability": 0.02746473,
+          "stake": 500
+        },
+        "3T:1-5-6": {
+          "expected_value": 1.3089,
+          "odds": 46.4,
+          "probability": 0.02820852,
+          "stake": 600
+        }
+      },
+      "date": "2026-12-12",
+      "hit": null,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": null,
+      "race_number": 12,
+      "recorded_at": "2026-12-12T15:46:07.813616+09:00",
+      "return_amount": null,
+      "settled_at": null,
+      "source": "automatic",
+      "stadium_number": 6,
+      "stake": 2000,
+      "status": "pending",
+      "validation": true
+    },
     "20261212-16-09": {
       "bets": {
         "3T:1-2-3": {
@@ -7310,6 +7380,6 @@
       "validation": true
     }
   },
-  "updated_at": "2026-12-12T15:04:57+09:00",
+  "updated_at": "2026-12-12T15:46:46+09:00",
   "version": 1
 }
