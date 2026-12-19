@@ -10501,17 +10501,17 @@
         }
       },
       "date": "2026-12-19",
-      "hit": null,
+      "hit": false,
       "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
-      "profit": null,
+      "profit": -2000,
       "race_number": 3,
       "recorded_at": "2026-12-19T11:05:54.546214+09:00",
-      "return_amount": null,
-      "settled_at": null,
+      "return_amount": 0,
+      "settled_at": "2026-12-19T11:53:08.250955+09:00",
       "source": "automatic",
       "stadium_number": 5,
       "stake": 2000,
-      "status": "pending",
+      "status": "settled",
       "validation": true
     },
     "20261219-09-02": {
@@ -10536,17 +10536,17 @@
         }
       },
       "date": "2026-12-19",
-      "hit": null,
+      "hit": false,
       "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
-      "profit": null,
+      "profit": -2000,
       "race_number": 2,
       "recorded_at": "2026-12-19T10:45:03.759749+09:00",
-      "return_amount": null,
-      "settled_at": null,
+      "return_amount": 0,
+      "settled_at": "2026-12-19T11:53:08.250955+09:00",
       "source": "automatic",
       "stadium_number": 9,
       "stake": 2000,
-      "status": "pending",
+      "status": "settled",
       "validation": true
     },
     "20261219-10-05": {
@@ -10717,8 +10717,43 @@
       "stake": 2000,
       "status": "settled",
       "validation": true
+    },
+    "20261219-21-08": {
+      "bets": {
+        "3T:1-2-3": {
+          "expected_value": 1.2918,
+          "odds": 33.2,
+          "probability": 0.03890826,
+          "stake": 400
+        },
+        "3T:1-2-4": {
+          "expected_value": 1.3079,
+          "odds": 23.0,
+          "probability": 0.05686376,
+          "stake": 700
+        },
+        "3T:1-2-5": {
+          "expected_value": 1.2533,
+          "odds": 15.9,
+          "probability": 0.07882634,
+          "stake": 900
+        }
+      },
+      "date": "2026-12-19",
+      "hit": null,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": null,
+      "race_number": 8,
+      "recorded_at": "2026-12-19T11:53:08.250955+09:00",
+      "return_amount": null,
+      "settled_at": null,
+      "source": "automatic",
+      "stadium_number": 21,
+      "stake": 2000,
+      "status": "pending",
+      "validation": true
     }
   },
-  "updated_at": "2026-12-19T11:06:13+09:00",
+  "updated_at": "2026-12-19T11:54:03+09:00",
   "version": 1
 }
