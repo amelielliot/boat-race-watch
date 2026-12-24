@@ -14104,6 +14104,41 @@
       "status": "settled",
       "validation": true
     },
+    "20261224-02-04": {
+      "bets": {
+        "3T:1-2-3": {
+          "expected_value": 1.2507,
+          "odds": 13.1,
+          "probability": 0.09547221,
+          "stake": 900
+        },
+        "3T:1-2-4": {
+          "expected_value": 1.1658,
+          "odds": 20.7,
+          "probability": 0.05631767,
+          "stake": 500
+        },
+        "3T:1-3-2": {
+          "expected_value": 1.8863,
+          "odds": 33.4,
+          "probability": 0.05647678,
+          "stake": 600
+        }
+      },
+      "date": "2026-12-24",
+      "hit": null,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": null,
+      "race_number": 4,
+      "recorded_at": "2026-12-24T11:55:13.098375+09:00",
+      "return_amount": null,
+      "settled_at": null,
+      "source": "automatic",
+      "stadium_number": 2,
+      "stake": 2000,
+      "status": "pending",
+      "validation": true
+    },
     "20261224-08-04": {
       "bets": {
         "3T:5-2-3": {
@@ -14161,17 +14196,17 @@
         }
       },
       "date": "2026-12-24",
-      "hit": null,
+      "hit": true,
       "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
-      "profit": null,
+      "profit": 16060,
       "race_number": 3,
       "recorded_at": "2026-12-24T11:23:50.868696+09:00",
-      "return_amount": null,
-      "settled_at": null,
+      "return_amount": 18060,
+      "settled_at": "2026-12-24T11:55:13.098375+09:00",
       "source": "automatic",
       "stadium_number": 9,
       "stake": 2000,
-      "status": "pending",
+      "status": "settled",
       "validation": true
     },
     "20261224-10-06": {
@@ -14231,17 +14266,17 @@
         }
       },
       "date": "2026-12-24",
-      "hit": null,
+      "hit": false,
       "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
-      "profit": null,
+      "profit": -2000,
       "race_number": 7,
       "recorded_at": "2026-12-24T11:23:50.868696+09:00",
-      "return_amount": null,
-      "settled_at": null,
+      "return_amount": 0,
+      "settled_at": "2026-12-24T11:55:13.098375+09:00",
       "source": "automatic",
       "stadium_number": 10,
       "stake": 2000,
-      "status": "pending",
+      "status": "settled",
       "validation": true
     },
     "20261224-11-03": {
@@ -14266,17 +14301,17 @@
         }
       },
       "date": "2026-12-24",
-      "hit": null,
+      "hit": false,
       "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
-      "profit": null,
+      "profit": -2000,
       "race_number": 3,
       "recorded_at": "2026-12-24T11:18:36.727223+09:00",
-      "return_amount": null,
-      "settled_at": null,
+      "return_amount": 0,
+      "settled_at": "2026-12-24T11:55:13.098375+09:00",
       "source": "automatic",
       "stadium_number": 11,
       "stake": 2000,
-      "status": "pending",
+      "status": "settled",
       "validation": true
     },
     "20261224-13-02": {
@@ -14313,8 +14348,43 @@
       "stake": 2000,
       "status": "settled",
       "validation": true
+    },
+    "20261224-18-08": {
+      "bets": {
+        "3T:1-2-6": {
+          "expected_value": 1.4235,
+          "odds": 38.2,
+          "probability": 0.03726556,
+          "stake": 700
+        },
+        "3T:1-3-2": {
+          "expected_value": 1.2279,
+          "odds": 44.4,
+          "probability": 0.02765433,
+          "stake": 500
+        },
+        "3T:3-2-6": {
+          "expected_value": 1.2268,
+          "odds": 27.0,
+          "probability": 0.04543604,
+          "stake": 800
+        }
+      },
+      "date": "2026-12-24",
+      "hit": null,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": null,
+      "race_number": 8,
+      "recorded_at": "2026-12-24T11:55:13.098375+09:00",
+      "return_amount": null,
+      "settled_at": null,
+      "source": "automatic",
+      "stadium_number": 18,
+      "stake": 2000,
+      "status": "pending",
+      "validation": true
     }
   },
-  "updated_at": "2026-12-24T11:50:03+09:00",
+  "updated_at": "2026-12-24T11:55:53+09:00",
   "version": 1
 }
