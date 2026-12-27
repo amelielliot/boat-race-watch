@@ -15665,17 +15665,17 @@
         }
       },
       "date": "2026-12-27",
-      "hit": null,
+      "hit": false,
       "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
-      "profit": null,
+      "profit": -2000,
       "race_number": 6,
       "recorded_at": "2026-12-27T12:27:36.954884+09:00",
-      "return_amount": null,
-      "settled_at": null,
+      "return_amount": 0,
+      "settled_at": "2026-12-27T12:59:01.279197+09:00",
       "source": "automatic",
       "stadium_number": 17,
       "stake": 2000,
-      "status": "pending",
+      "status": "settled",
       "validation": true
     },
     "20261227-18-08": {
@@ -15735,17 +15735,17 @@
         }
       },
       "date": "2026-12-27",
-      "hit": null,
+      "hit": false,
       "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
-      "profit": null,
+      "profit": -2000,
       "race_number": 9,
       "recorded_at": "2026-12-27T12:17:15.304409+09:00",
-      "return_amount": null,
-      "settled_at": null,
+      "return_amount": 0,
+      "settled_at": "2026-12-27T12:59:01.279197+09:00",
       "source": "automatic",
       "stadium_number": 18,
       "stake": 2000,
-      "status": "pending",
+      "status": "settled",
       "validation": true
     },
     "20261227-22-03": {
@@ -15784,6 +15784,6 @@
       "validation": true
     }
   },
-  "updated_at": "2026-12-27T12:28:38+09:00",
+  "updated_at": "2026-12-27T12:59:02+09:00",
   "version": 1
 }
