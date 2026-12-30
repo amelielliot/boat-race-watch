@@ -17288,6 +17288,41 @@
       "status": "settled",
       "validation": true
     },
+    "20261230-02-01": {
+      "bets": {
+        "3T:1-2-3": {
+          "expected_value": 1.1731,
+          "odds": 23.8,
+          "probability": 0.04929124,
+          "stake": 500
+        },
+        "3T:1-2-6": {
+          "expected_value": 1.3575,
+          "odds": 17.0,
+          "probability": 0.07985323,
+          "stake": 900
+        },
+        "3T:1-3-6": {
+          "expected_value": 1.8372,
+          "odds": 31.8,
+          "probability": 0.05777316,
+          "stake": 600
+        }
+      },
+      "date": "2026-12-30",
+      "hit": null,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": null,
+      "race_number": 1,
+      "recorded_at": "2026-12-30T10:34:17.038617+09:00",
+      "return_amount": null,
+      "settled_at": null,
+      "source": "automatic",
+      "stadium_number": 2,
+      "stake": 2000,
+      "status": "pending",
+      "validation": true
+    },
     "20261230-06-01": {
       "bets": {
         "3T:1-3-2": {
@@ -17319,6 +17354,41 @@
       "settled_at": null,
       "source": "automatic",
       "stadium_number": 6,
+      "stake": 2000,
+      "status": "pending",
+      "validation": true
+    },
+    "20261230-16-01": {
+      "bets": {
+        "3T:4-3-1": {
+          "expected_value": 1.7889,
+          "odds": 36.5,
+          "probability": 0.04901067,
+          "stake": 700
+        },
+        "3T:4-3-5": {
+          "expected_value": 1.7477,
+          "odds": 37.9,
+          "probability": 0.04611249,
+          "stake": 700
+        },
+        "3T:4-3-6": {
+          "expected_value": 2.0572,
+          "odds": 47.6,
+          "probability": 0.04321904,
+          "stake": 600
+        }
+      },
+      "date": "2026-12-30",
+      "hit": null,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": null,
+      "race_number": 1,
+      "recorded_at": "2026-12-30T10:34:17.038617+09:00",
+      "return_amount": null,
+      "settled_at": null,
+      "source": "automatic",
+      "stadium_number": 16,
       "stake": 2000,
       "status": "pending",
       "validation": true
@@ -17394,6 +17464,6 @@
       "validation": true
     }
   },
-  "updated_at": "2026-12-30T10:29:31+09:00",
+  "updated_at": "2026-12-30T10:34:54+09:00",
   "version": 1
 }
