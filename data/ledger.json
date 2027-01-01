@@ -19101,6 +19101,41 @@
       "status": "settled",
       "validation": true
     },
+    "20270101-06-02": {
+      "bets": {
+        "3T:1-4-3": {
+          "expected_value": 1.2551,
+          "odds": 24.8,
+          "probability": 0.05061079,
+          "stake": 900
+        },
+        "3T:1-4-5": {
+          "expected_value": 1.2535,
+          "odds": 30.4,
+          "probability": 0.04123198,
+          "stake": 700
+        },
+        "3T:1-5-3": {
+          "expected_value": 1.217,
+          "odds": 47.5,
+          "probability": 0.02562155,
+          "stake": 400
+        }
+      },
+      "date": "2027-01-01",
+      "hit": null,
+      "model_version": "conditional-logit-v2-3t@426317dd8f732d1d+trifecta-hit-v1",
+      "profit": null,
+      "race_number": 2,
+      "recorded_at": "2027-01-01T10:43:28.196333+09:00",
+      "return_amount": null,
+      "settled_at": null,
+      "source": "automatic",
+      "stadium_number": 6,
+      "stake": 2000,
+      "status": "pending",
+      "validation": true
+    },
     "20270101-08-02": {
       "bets": {
         "3T:1-5-6": {
@@ -19195,6 +19230,6 @@
       "validation": true
     }
   },
-  "updated_at": "2027-01-01T10:38:37+09:00",
+  "updated_at": "2027-01-01T10:43:48+09:00",
   "version": 1
 }
